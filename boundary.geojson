@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "boundary",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "area_id": 1 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 78.442266697044815, 17.294142227920322 ], [ 78.441991889155986, 17.314008713162519 ], [ 78.42130973828111, 17.313743505398598 ], [ 78.421586762083336, 17.293877343074001 ], [ 78.442266697044815, 17.294142227920322 ] ] ] } }
+]
+}
